@@ -29,7 +29,7 @@ jobs:
           node-version: 22
           cache: npm
       - name: Install dependencies
-        run: npm ci
+        run: npm install
       - name: Build static site
         run: npx vite build --base=/PROPHETEUNIVERSAL-LLC/
       - name: Setup Pages
